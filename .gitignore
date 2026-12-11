@@ -1,0 +1,16 @@
+.venv/
+.env
+data/
+mlruns/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+__pycache__/
+*.py[cod]
+*.duckdb
+*.duckdb.wal
+.pytest_cache/
+.ruff_cache/
+dbt_features/target/
+dbt_features/logs/
+dbt_features/dbt_packages/

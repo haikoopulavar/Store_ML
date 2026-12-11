@@ -1,0 +1,17 @@
+duckdb
+dbt-duckdb
+pandas
+numpy
+pyarrow
+lightgbm
+scikit-learn
+mlflow
+shap
+matplotlib
+fastapi
+uvicorn
+pydantic
+streamlit
+pytest
+httpx
+ruff

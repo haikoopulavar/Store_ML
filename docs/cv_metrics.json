@@ -1,0 +1,48 @@
+{
+  "experiment_name": "rossmann_demand_forecasting",
+  "registered_model_name": "store_demand_forecaster",
+  "naive_run_id": "e00f1aed0a9a43b19d0a7aa7f95250f9",
+  "lgbm_run_id": "879faf68eb7e48cbb55a28f662ef65c7",
+  "folds": [
+    {
+      "fold": 1,
+      "val_start": "2015-05-09",
+      "val_end": "2015-06-05",
+      "train_rows": 868914,
+      "val_rows": 31220,
+      "naive_wape": 0.329,
+      "lgbm_wape": 0.1008,
+      "naive_cost_usd": 197371319.5,
+      "lgbm_cost_usd": 70819254.58
+    },
+    {
+      "fold": 2,
+      "val_start": "2015-06-06",
+      "val_end": "2015-07-03",
+      "train_rows": 900134,
+      "val_rows": 31220,
+      "naive_wape": 0.3533,
+      "lgbm_wape": 0.0928,
+      "naive_cost_usd": 229954176.5,
+      "lgbm_cost_usd": 49596017.96
+    },
+    {
+      "fold": 3,
+      "val_start": "2015-07-04",
+      "val_end": "2015-07-31",
+      "train_rows": 931354,
+      "val_rows": 31220,
+      "naive_wape": 0.3366,
+      "lgbm_wape": 0.0967,
+      "naive_cost_usd": 206281008.5,
+      "lgbm_cost_usd": 60016460.66
+    }
+  ],
+  "mean_naive_wape": 0.3396,
+  "mean_lgbm_wape": 0.0968,
+  "wape_lift_pct": 71.51,
+  "mean_naive_cost_usd": 211202168.17,
+  "mean_lgbm_cost_usd": 60143911.07,
+  "cost_savings_usd": 151058257.1,
+  "cost_savings_pct": 71.52
+}

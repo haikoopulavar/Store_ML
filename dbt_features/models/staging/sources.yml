@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: train
+        description: "Raw Rossmann daily store sales records."
+      - name: store
+        description: "Raw Rossmann store metadata."

@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: fct_store_features
+    description: "Leak-free daily store demand feature mart with a 35-day lag buffer (28d horizon + 7d reporting lag)."
+    columns:
+      - name: sales_date
+        tests:
+          - not_null
+      - name: store_id
+        tests:
+          - not_null
+      - name: target_sales
+        tests:
+          - not_null
+      - name: sales_lag_35
+        tests:
+          - not_null
+      - name: sales_lag_42
+        tests:
+          - not_null
